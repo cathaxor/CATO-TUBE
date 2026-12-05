@@ -157,7 +157,7 @@ Debug APKs are written under `app/build/outputs/apk/full/debug/` and `app/build/
 
 1. Use Android Studio's **Generate Signed App Bundle or APK** flow or align the unsigned APK with `zipalign` and sign it with `apksigner`. Use the same release key for future updates.
 2. Run `apksigner verify --verbose --print-certs CATO-TUBE-1.3.0-release.apk`. Generate a SHA-256 checksum for the signed file.
-3. Create the GitHub release with tag `v1.3.0` on the commit that produced the APK. Upload the signed APK and checksum to **Release assets**. Keep the keystore, its password, and local signing notes private.
+3. Create the GitHub release with tag `v1.3.0` on the commit containing the source used to build the APK. Publish the signed APK, the checksum, and the corresponding source and notices. Keep signing credentials private.
 
 [Android app signing](https://developer.android.com/studio/publish/app-signing) · [GitHub Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
 
@@ -168,3 +168,7 @@ Debug APKs are written under `app/build/outputs/apk/full/debug/` and `app/build/
 - Check the notification prompt, default and custom folders, remove-from-storage flow, long captions, and the browser's Shields counter.
 
 Site-specific formats vary with the source and can change when a website changes. Extractors may be unable to resolve private, expired, or region-restricted content. Use media you have permission to download.
+
+## License
+
+The original CATO-TUBE source and assets are available under [Apache 2.0](LICENSE). See [third-party licenses and Full APK distribution terms](THIRD_PARTY.md).
