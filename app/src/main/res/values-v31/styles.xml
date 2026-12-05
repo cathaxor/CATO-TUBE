@@ -1,0 +1,11 @@
+<resources>
+    <style name="AppTheme" parent="BaseAppTheme">
+        <item name="android:windowSplashScreenBackground">@color/cato_background</item>
+        <item name="android:windowBackground">@color/cato_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/cato_splash_logo</item>
+    </style>
+    <style name="AppThemeLight" parent="BaseAppThemeLight">
+        <item name="android:windowSplashScreenBackground">#F8F5FF</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/cato_splash_logo</item>
+    </style>
+</resources>

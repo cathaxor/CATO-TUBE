@@ -1,0 +1,6 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/cato_background" />
+    <item android:width="130dp" android:height="130dp" android:gravity="center">
+        <bitmap android:src="@drawable/cato_tube_logo" android:gravity="fill" android:filter="true" />
+    </item>
+</layer-list>

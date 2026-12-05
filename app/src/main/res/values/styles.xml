@@ -1,0 +1,13 @@
+<resources>
+    <style name="BaseAppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@drawable/cato_starting_window</item>
+        <item name="android:colorAccent">@color/cato_accent</item>
+    </style>
+    <style name="AppTheme" parent="BaseAppTheme" />
+    <style name="BaseAppThemeLight" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F8F5FF</item>
+        <item name="android:colorAccent">#6233C0</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="AppThemeLight" parent="BaseAppThemeLight" />
+</resources>
